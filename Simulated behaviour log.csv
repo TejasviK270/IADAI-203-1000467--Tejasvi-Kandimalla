@@ -1,0 +1,9 @@
+Day,Log time,Mood,Screen (min),Rule,Suggestion,Done
+1,20:10,2,260,R1,20-min walk,No
+2,19:45,3,200,R4,10-min stretch,Yes
+3,20:30,2,100,R2,5-min breathing,Yes
+4,20:05,4,250,R3,30-min offline,No
+5,20:20,2,180,R1,20-min walk,Yes
+6,19:50,3,150,R4,10-min stretch,Yes
+7,19:48,4,110,R5,Gratitude prompt,Yes
+"After day 5, average mood is 2.6 and average screen time is 198 minutes. Most logs are in the 20:00 hour, so the reminder moves to 19:45. Mood is above 2.5, so break length stays the same.",,,,,,
