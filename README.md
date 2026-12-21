@@ -79,7 +79,7 @@ AFTER 5 days of logs:
 ```
 
 - [Flowchart](ai_flowchart.png)
-- [Behaviour log](behaviour_log.csv)
+- [Behaviour log](Simulated behaviour log.csv)
 
 ## Ethics and Accessibility
 Mood and journal data are sensitive, so a real version needs consent, minimal storage, encryption and deletion. Users can skip suggestions. The design uses text labels, readable contrast and large buttons. It is not medical advice, and very low mood points users to human support.
