@@ -51,7 +51,6 @@ If the user is busy, the reminder waits until the busy period ends. After 5 days
 ![Planner](screenshots/04_planner.png)
 ![Journal](screenshots/05_journal.png)
 ![Habits](screenshots/06_habits.png)
-![Tips](screenshots/07_tips.png)
 
 ### Pseudocode
 
