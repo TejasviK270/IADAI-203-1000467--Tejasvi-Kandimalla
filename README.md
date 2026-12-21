@@ -44,6 +44,15 @@ The AI is simulated with rules. No model is trained.
 
 If the user is busy, the reminder waits until the busy period ends. After 5 days, the design adapts reminder time and break length. This is simulated in the behaviour log.
 
+## Screenshots
+![Home](screenshots/01_home.png)
+![Mood](screenshots/02_mood.png)
+![Screen time](screenshots/03_screentime.png)
+![Planner](screenshots/04_planner.png)
+![Journal](screenshots/05_journal.png)
+![Habits](screenshots/06_habits.png)
+![Tips](screenshots/07_tips.png)
+
 ### Pseudocode
 
 ```
