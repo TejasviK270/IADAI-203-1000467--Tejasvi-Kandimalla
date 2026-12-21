@@ -7,7 +7,7 @@ MindPatch is a prototype for students facing screen fatigue and academic stress.
 
 **Prototype:** https://gazelle-qr6xqg.my.canva.site/
 
-**Wireframes:** https://www.figma.com/proto/dFb11BSSEJ58SEOg9y6rSg/Untitled?node-id=0-1&t=cSHjAGqKsljS8OuK-1
+**Wireframes:** https://www.figma.com/design/dFb11BSSEJ58SEOg9y6rSg/Untitled?node-id=0-1&t=cSHjAGqKsljS8OuK-1
 
 ## Problem Statement
 Students need a gentle, private way to notice how screen use and mood interact, and to take small breaks that fit their schedule.
